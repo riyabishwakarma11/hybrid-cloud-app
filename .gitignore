@@ -1,0 +1,15 @@
+# Dependencies & build output
+node_modules/
+app/node_modules/
+app/dist/
+
+# Environment & secrets (never commit cloud keys or SSH keys)
+.env
+.env.*
+*.pem
+*.key
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
